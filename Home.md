@@ -4,12 +4,12 @@ Sion Jeon edited this page on Dec 1, 2023
 
 ## 1.1 What you need
 **1.1.1 Supported laser sensors**
-* XV11 Lidar
 * RPLidar
 * YDLIDAR X4
-* Hokuyo (SCIP 2.2 Compliant)
-* Intel RealSense R200
-* Kinect
+* YDLIDAR G4
+* YDLIDAR G6
+* Intel RealSense D455
+
 
 
 **1.1.2 Supported IMUs**
@@ -17,9 +17,10 @@ Sion Jeon edited this page on Dec 1, 2023
 * MPU6050
 * MPU9150
 * MPU9250
+* iAHRS
 
 **1.1.3 Micro-controller**
-* Teensy 3.1/3.2, 3.5/3.6
+* Arudino UNO
 
 **1.1.4 Linux computer**
 * Ubuntu installed laptop (for development)
@@ -27,19 +28,17 @@ Sion Jeon edited this page on Dec 1, 2023
 * Ubuntu install ARM based dev board (for the robot)
 * Tested Boards:
 `Raspberry Pi 3/B+`
-``Odroid XU4``
-``Jetson TK1``
-``Jetson TX1``
-``Radxa Rock Pro``
+``Jetson Xavier AGX``
+``Jetson Nano``
+
 
 **1.1.5 Supported Motor Drivers**
-* L298
-* BTS7960
-* Electronic Speed Controller (ESC) w/ Reverse. This has been tested on brushless motors used in RC cars and hoverboard motors.
+* L298N [link](https://www.icbanq.com/P012835116)
+* Cytron MDD20A [link](https://www.devicemart.co.kr/goods/view?no=13179162)
 
 **1.1.6 Motor**
-* 2 x Motors with encoders (2WD/ACKERMANN)
-* 4 X Motors with encoders (4WD/MECANUM)
+* 2 x Motors with encoders [link](https://www.dfrobot.com/product-1006.html)
+
 
 **1.1.7 Wheels**
 * 2 x Wheels (2WD)
@@ -48,7 +47,7 @@ Sion Jeon edited this page on Dec 1, 2023
 
 **1.1.8 Batteries**
 * 1 x 3/4 Cell LiPo Batteries
-* Voltage Converters (depends on the devboard and sensors you use)
+* SAMSUNG 7.4V Battery pack [link](https://xn--9t4bq8drsan1u.com/product/%EC%82%BC%EC%84%B1-18650-%EB%B0%B0%ED%84%B0%EB%A6%AC%ED%8C%A9-2s2p-74v-5200mah%EB%A6%AC%ED%8A%AC%EC%9D%B4%EC%98%A8-%EC%A0%9C%EC%9E%91%ED%98%95-1x4/2715/)
 
 **1.1.9 Miscellaneous**
 * 1 x Wood or Acrylic sheet for the robot base
