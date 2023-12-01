@@ -42,12 +42,13 @@ Sion Jeon edited this page on Dec 1, 2023
 
 **1.1.7 Wheels**
 * 2 x Wheels (2WD)
-* 1 x Caster Wheel (2WD)
-* 4 x Wheel (4WD/MECANUM/ACKERMANN)
+* 1 x Caster Wheel 
+
 
 **1.1.8 Batteries**
-* 1 x 3/4 Cell LiPo Batteries
-* SAMSUNG 7.4V Battery pack [link](https://xn--9t4bq8drsan1u.com/product/%EC%82%BC%EC%84%B1-18650-%EB%B0%B0%ED%84%B0%EB%A6%AC%ED%8C%A9-2s2p-74v-5200mah%EB%A6%AC%ED%8A%AC%EC%9D%B4%EC%98%A8-%EC%A0%9C%EC%9E%91%ED%98%95-1x4/2715/)
+* iEnergt 2N  Battery 20800mAh for SBC [link](https://www.coupang.com/vp/products/1250977173?itemId=2250197044&vendorItemId=70247580450&src=1032034&spec=10305197&addtag=400&ctag=1250977173&lptag=I2250197044&itime=20231201145602&pageType=PRODUCT&pageValue=1250977173&wPcid=11640597894181445782286&wRef=prod.danawa.com&wTime=20231201145602&redirect=landing&mcid=6445afc2bb9e4038b769a91ee62e596d&isAddedCart=)
+* SAMSUNG 7.4V Battery pack for USB HUB
+[link](https://xn--9t4bq8drsan1u.com/product/%EC%82%BC%EC%84%B1-18650-%EB%B0%B0%ED%84%B0%EB%A6%AC%ED%8C%A9-2s2p-74v-5200mah%EB%A6%AC%ED%8A%AC%EC%9D%B4%EC%98%A8-%EC%A0%9C%EC%9E%91%ED%98%95-1x4/2715/)
 
 **1.1.9 Miscellaneous**
 * 1 x Wood or Acrylic sheet for the robot base
